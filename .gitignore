@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Raw data: licensed or too large for the repo, see README for sources
+data/*
+
+# Lecture slides and papers: copyrighted, linked in README instead
+references/
